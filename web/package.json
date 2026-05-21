@@ -98,7 +98,7 @@
     "immer": "^11.1.0",
     "jotai": "^2.16.1",
     "js-audio-recorder": "^1.0.7",
-    "js-cookie": "^3.0.5",
+    "js-cookie": "^3.0.7",
     "js-yaml": "^4.1.0",
     "jsonschema": "^1.5.0",
     "katex": "^0.16.25",
